@@ -7,7 +7,7 @@ CallSheet Kit is a single offline HTML file for indie film crews, photo shoots, 
 - **No login. No upload. No subscription.** Everything runs in your browser tab.
 - **Works offline** — one HTML file, no external scripts, fonts, images or network calls.
 - **Free edition: 1 shoot day · 6 scenes · 8 crew & cast · one-page call sheet print.**
-- **[CallSheet Kit Pro](https://csjcreative3.gumroad.com/l/callsheet-kit) — $24 one-time:** up to 60 scenes, 80 crew & cast, multi-day projects, drag reorder with instant re-timing, undo/redo, department filters, equipment checklist, 4 more print reports (+ bonus gear checklist), CSV exports, JSON backup / restore and a project library.
+- **[CallSheet Kit Pro](https://csjcreative3.gumroad.com/l/callsheet-kit) — $14 one-time:** up to 60 scenes, 80 crew & cast, multi-day projects, drag reorder with instant re-timing, undo/redo, department filters, equipment checklist, 4 more print reports (+ bonus gear checklist), CSV exports, JSON backup / restore and a project library.
 
 > Live demo (GitHub Pages): https://dongmulnongjang.github.io/callsheet-kit/
 > Local: download `index.html` and double-click it. That's it.
@@ -68,7 +68,7 @@ In the browser print dialog turn **Background graphics ON** and **Headers and fo
 
 ## Free vs Pro
 
-| | Free | Pro — $24 one-time |
+| | Free | Pro — $14 one-time |
 |---|---|---|
 | Shoot days · scenes · crew & cast | 1 · 6 · 8 | 14 · 60 · 80 |
 | Schedule engine, conflict checks, timeline bar | ✓ | ✓ |
@@ -100,7 +100,7 @@ CallSheet Kit is a planning aid for producers, 1st ADs and solo creators. It is 
 3. Repository **Settings → Pages → Deploy from a branch → `main` / `/ (root)` → Save**.
 4. Your free edition is live at `https://<your-github-username>.github.io/callsheet-kit/`.
 
-Before publishing, set your Gumroad product URL in **one place**: the `var UPGRADE_URL = '…';` line inside `index.html` (it turns the upgrade modal's note into a real “Get CallSheet Kit Pro — $24 →” button). This copy is already set to the live Gumroad product page (https://csjcreative3.gumroad.com/l/callsheet-kit).
+Before publishing, set your Gumroad product URL in **one place**: the `var UPGRADE_URL = '…';` line inside `index.html` (it turns the upgrade modal's note into a real “Get CallSheet Kit Pro — $14 →” button). This copy is already set to the live Gumroad product page (https://csjcreative3.gumroad.com/l/callsheet-kit).
 
 ## Files
 

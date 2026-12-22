@@ -1908,7 +1908,7 @@ input[type="date"].inp, input[type="time"].inp { font-family: var(--f-mono); fon
         out += '<button class="repcard locked" data-act="upgrade">' +
           '<span class="rnum">' + (i + 1) + ' <span class="lockbadge">PRO</span></span>' +
           '<span class="rname">' + esc(r.name) + '</span><span class="rdesc">' + esc(r.desc) + '</span>' +
-          '<span class="rfoot">' + ic('lock') + 'Unlock in Pro — $24</span></button>';
+          '<span class="rfoot">' + ic('lock') + 'Unlock in Pro — $14</span></button>';
       }
       /*FREE_ONLY_END*/
     });
@@ -1992,14 +1992,14 @@ input[type="date"].inp, input[type="time"].inp { font-family: var(--f-mono); fon
       
       '</div>' +
       /*FREE_ONLY_START*/
-      '<div class="panel gcard"><h3>' + ic('lock') + 'CallSheet Kit Pro — $24 one-time</h3>' +
+      '<div class="panel gcard"><h3>' + ic('lock') + 'CallSheet Kit Pro — $14 one-time</h3>' +
       '<p>The Free edition covers one shoot day with up to 6 scenes and 8 people, plus the standard call sheet print.</p>' +
       '<ul>' +
       '<li>Up to <b>60 scenes</b> and <b>80 crew &amp; cast</b>, <b>multi-day</b> projects (up to 14 shoot days)</li>' +
       '<li><b>Drag reorder</b> with instant time recalculation, <b>undo / redo</b> (60 steps)</li>' +
       '<li><b>Department filters</b> and an <b>equipment checklist</b></li>' +
       '<li><b>4 print reports</b> + equipment checklist, <b>CSV</b> and <b>JSON</b> backup / restore, <b>project library</b></li>' +
-      '</ul><p style="margin-top:10px"><button class="btn primary" data-act="upgrade">' + ic('spark') + 'See Pro — $24 one-time</button></p></div>' +
+      '</ul><p style="margin-top:10px"><button class="btn primary" data-act="upgrade">' + ic('spark') + 'See Pro — $14 one-time</button></p></div>' +
       /*FREE_ONLY_END*/
       
       '<div class="panel gcard"><h3>' + ic('refresh') + 'Project actions</h3><p>Start over or reload the built-in demo production. These replace everything in this workspace.</p>' +
@@ -2051,13 +2051,13 @@ input[type="date"].inp, input[type="time"].inp { font-family: var(--f-mono); fon
       'Same offline single HTML file — yours forever'
     ];
     var cta = UPGRADE_URL
-      ? '<a class="btn primary" href="' + esc(UPGRADE_URL) + '" target="_blank" rel="noopener">Get CallSheet Kit Pro — $24 →</a>'
+      ? '<a class="btn primary" href="' + esc(UPGRADE_URL) + '" target="_blank" rel="noopener">Get CallSheet Kit Pro — $14 →</a>'
       : '<button type="button" class="btn primary" data-act="modal-close">Got it — keep using Free</button>';
     openModal('<div class="upcard">' +
       '<div class="up-top"><div class="up-kick">CallSheet Kit Pro</div><div class="up-title">Unlock the<br>full production kit</div>' +
-      '<div class="up-price"><b>$24</b><span>one-time · yours forever · offline single HTML file</span></div></div>' +
+      '<div class="up-price"><b>$14</b><span>one-time · yours forever · offline single HTML file</span></div></div>' +
       '<div class="up-body"><ul class="up-list">' + feats.map(function (f) { return '<li>' + ic('check') + '<span>' + f + '</span></li>'; }).join('') + '</ul>' +
-      '<div class="up-note">' + (UPGRADE_URL ? 'Secure checkout on Gumroad · instant download · license for one production company.' : 'The purchase link for this copy is not connected yet. Paste your Gumroad product URL into <code>var UPGRADE_URL</code> at the top of callsheet_free.html (see README) and this button becomes the live “Get CallSheet Kit Pro — $24” link.') + '</div></div>' +
+      '<div class="up-note">' + (UPGRADE_URL ? 'Secure checkout on Gumroad · instant download · license for one production company.' : 'The purchase link for this copy is not connected yet. Paste your Gumroad product URL into <code>var UPGRADE_URL</code> at the top of callsheet_free.html (see README) and this button becomes the live “Get CallSheet Kit Pro — $14” link.') + '</div></div>' +
       '<div class="up-foot">' + cta + '<button type="button" class="btn ghost" data-act="modal-close">Not now</button></div>' +
       '</div>', 'upgrade');
     modalKind = 'upgrade';
